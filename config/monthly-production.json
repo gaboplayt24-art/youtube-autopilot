@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "startsAt": "2026-11-30T00:00:00.000Z",
-  "endsAt": "2026-12-31T00:00:00.000Z",
+  "startsAt": "2026-12-04T00:00:00.000Z",
+  "endsAt": "2027-01-04T00:00:00.000Z",
   "maxEpisodes": 4,
   "maxAttemptsPerEpisode": null,
   "maxAttempts": null,
@@ -10,7 +10,7 @@
   "episodes": [
     {
       "runId": "bible-nativity-008",
-      "notBefore": "2026-11-30T00:00:00.000Z",
+      "notBefore": "2026-12-04T00:00:00.000Z",
       "topic": "The first Christmas in the Gospels: the census, the manger, the shepherds and the magi in Luke 2 and Matthew 2"
     },
     {
