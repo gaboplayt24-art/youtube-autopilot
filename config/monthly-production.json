@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "startsAt": "2026-12-07T00:00:00.000Z",
-  "endsAt": "2027-01-07T00:00:00.000Z",
+  "startsAt": "2026-12-11T00:00:00.000Z",
+  "endsAt": "2027-01-11T00:00:00.000Z",
   "maxEpisodes": 4,
   "maxAttemptsPerEpisode": null,
   "maxAttempts": null,
@@ -10,12 +10,12 @@
   "episodes": [
     {
       "runId": "bible-nativity-008",
-      "notBefore": "2026-12-07T00:00:00.000Z",
+      "notBefore": "2026-12-11T00:00:00.000Z",
       "topic": "The first Christmas in the Gospels: the census, the manger, the shepherds and the magi in Luke 2 and Matthew 2"
     },
     {
       "runId": "bible-babel-009",
-      "notBefore": "2026-12-07T00:00:00.000Z",
+      "notBefore": "2026-12-11T00:00:00.000Z",
       "topic": "The Tower of Babel: the bricks, the plain of Shinar and the scattering in Genesis 11"
     }
   ],
